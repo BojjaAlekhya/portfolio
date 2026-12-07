@@ -1,0 +1,113 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 4021 >>
+stream
+0.060 0.090 0.180 rg
+BT /F2 18 Tf 1 0 0 1 215 748 Tm (BOJJA ALEKHYA) Tj ET
+0.200 0.240 0.320 rg
+BT /F1 9.5 Tf 1 0 0 1 72 728 Tm (bojjaalekhya12@gmail.com  |  Ph no: +91 6309081957  |  linkedin.com/in/bojja-alekhya) Tj ET
+0.200 0.240 0.320 rg
+BT /F1 9.5 Tf 1 0 0 1 218 714 Tm (github.com/BojjaAlekhya) Tj ET
+0.120 0.160 0.320 rg
+BT /F2 11 Tf 1 0 0 1 50 686 Tm (CAREER OBJECTIVE) Tj ET
+0.250 0.300 0.450 RG 0.70 w 50 681 m 562 681 l S
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 50 665 Tm (To secure a challenging entry-level position as a Data Analyst where I can utilize my technical skills,) Tj ET
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 50 651 Tm (analytical thinking, and passion for learning to develop efficient and innovative solutions.) Tj ET
+0.120 0.160 0.320 rg
+BT /F2 11 Tf 1 0 0 1 50 623 Tm (EDUCATION) Tj ET
+0.250 0.300 0.450 RG 0.70 w 50 618 m 562 618 l S
+0.120 0.140 0.180 rg
+BT /F2 10 Tf 1 0 0 1 50 601 Tm (Rise Krishna Sai Prakasam Group of Institutions, Valluru) Tj ET
+0.120 0.140 0.180 rg
+BT /F1 9.5 Tf 1 0 0 1 448 601 Tm (August 2024 - May 2026) Tj ET
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 50 587 Tm (Master of Computer Applications \(MCA\) | CGPA: 8.11) Tj ET
+0.120 0.140 0.180 rg
+BT /F2 10 Tf 1 0 0 1 50 564 Tm (Sri Harshini Degree College, Ongole) Tj ET
+0.120 0.140 0.180 rg
+BT /F1 9.5 Tf 1 0 0 1 440 564 Tm (September 2021 - May 2024) Tj ET
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 50 550 Tm (Bachelor of Science \(B.Sc\) | CGPA: 7.50) Tj ET
+0.120 0.160 0.320 rg
+BT /F2 11 Tf 1 0 0 1 50 522 Tm (TECHNICAL SKILLS) Tj ET
+0.250 0.300 0.450 RG 0.70 w 50 517 m 562 517 l S
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 58 500 Tm (- Programming: Python, SQL) Tj ET
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 58 485 Tm (- Database: MySQL) Tj ET
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 58 470 Tm (- Tools: Jupyter Notebook, VS Code, MySQL Workbench) Tj ET
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 58 455 Tm (- Areas of Interest: Data Analytics, Data Science, Data Structures & Algorithms,) Tj ET
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 148 441 Tm (Data Visualization, Data Preprocessing) Tj ET
+0.120 0.160 0.320 rg
+BT /F2 11 Tf 1 0 0 1 50 413 Tm (PROJECTS) Tj ET
+0.250 0.300 0.450 RG 0.70 w 50 408 m 562 408 l S
+0.120 0.140 0.180 rg
+BT /F2 10 Tf 1 0 0 1 50 391 Tm (Automated Examination System for Evaluation Subjective and MCQ | Python, AI, NLP & ML) Tj ET
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 58 375 Tm (- Developed an AI-powered system to automate the evaluation of subjective and MCQ-based) Tj ET
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 66 362 Tm (examination papers.) Tj ET
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 58 346 Tm (- Applied AI and NLP techniques to analyze subjective answers and automatically match) Tj ET
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 66 333 Tm (MCQ responses with predefined correct answers.) Tj ET
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 58 317 Tm (- Reduced manual effort, improved evaluation accuracy and efficiency, and streamlined the) Tj ET
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 66 304 Tm (examination process.) Tj ET
+0.120 0.160 0.320 rg
+BT /F2 11 Tf 1 0 0 1 50 276 Tm (SOFT SKILLS) Tj ET
+0.250 0.300 0.450 RG 0.70 w 50 271 m 562 271 l S
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 58 254 Tm (- Analytical Thinking and Problem-Solving) Tj ET
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 58 240 Tm (- Communication and Teamwork) Tj ET
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 58 226 Tm (- Time Management) Tj ET
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 58 212 Tm (- Adaptability and Quick Learning) Tj ET
+0.120 0.140 0.180 rg
+BT /F1 10 Tf 1 0 0 1 58 198 Tm (- Interpersonal Skills) Tj ET
+0.120 0.160 0.320 rg
+BT /F2 11 Tf 1 0 0 1 50 170 Tm (CERTIFICATES) Tj ET
+0.250 0.300 0.450 RG 0.70 w 50 165 m 562 165 l S
+0.120 0.140 0.180 rg
+BT /F2 10 Tf 1 0 0 1 50 148 Tm (Full Stack Development \(MERN\) - SmartBridge Educational Services Pvt. Ltd.) Tj ET
+0.200 0.240 0.320 rg
+BT /F1 9.5 Tf 1 0 0 1 50 134 Tm (Credential URL: https://tinyurl.com/4cakaky6) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4469
+%%EOF
